@@ -1,0 +1,57 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# ============================================================
+# 开奖研究所 · LotteryStudio
+# 仓库只存放源码：历史数据、依赖、构建产物、运行目录一律不入库
+# ============================================================
+
+# ---------- Python ----------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---------- 本地数据库与运行日志 ----------
+# 历史开奖数据由「更新数据」抓取生成，不入库；首次运行会自动建库。
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# ---------- Node / 前端 ----------
+node_modules/
+frontend/dist/
+frontend/.vite/
+.pnpm-store/
+pnpm-debug.log*
+
+# ---------- 日志 ----------
+*.log
+
+# ---------- 打包产物 ----------
+# PyInstaller 中间目录 / 输出目录 / 临时模板目录（均为构建时生成）
+packaging/build/
+packaging/dist/
+packaging/_tmpl/
+
+# 本地「跑一跑」目录：放单文件 exe 及其运行期 data/。
+# exe 通过 GitHub Releases 分发，不提交进仓库。
+exe/
+
+# ---------- 编辑器 / 操作系统 ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

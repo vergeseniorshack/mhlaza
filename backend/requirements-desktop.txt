@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# 桌面版额外依赖（构建 exe 时在 requirements.txt 之上叠加安装）
+-r requirements.txt
+pywebview>=5.0
+pyinstaller>=6.10

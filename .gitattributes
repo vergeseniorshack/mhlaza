@@ -1,0 +1,32 @@
+# 换行符策略：仓库内统一存 LF，检出到 Windows 时按 autocrlf 转 CRLF。
+# 这样跨平台协作不会因 CRLF/LF 差异产生整文件 diff。
+* text=auto
+
+# Windows 脚本按文本处理，保证换行不被破坏
+*.ps1   text
+*.bat   text
+*.cmd   text
+
+# 二进制文件：禁止换行转换与文本 diff
+*.exe   binary
+*.dll   binary
+*.pyd   binary
+*.ico   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.woff  binary
+*.woff2 binary
+*.db    binary
+
+# 语言统计与 diff 提示
+*.md    text
+*.py    text
+*.vue   text
+*.js    text
+*.css   text
+*.json  text
+*.yaml  text
+*.yml   text
+*.toml  text
